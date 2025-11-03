@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="estilo.css">
+    <link rel="icon" type="image/png" href="imagem/icone.png">
+    <title>Fãn Clube</title>
+</head>
+
+<body class="fundo">
+    <h1>&nbsp;&nbsp;Cadastro para o Fã Clube</h1>
+    <br>
+    <div class="formatacao-forms">
+    <br>
+        <div class="inputbox">
+            <form>
+                <input type="text" name="nome" id="nome" class="inputuser" required>
+                <label for="nome" class="labelinput">&nbsp;&nbsp;Nome completo</label>
+        </div>
+        <br> <br>
+        <div class="inputbox">
+            <input type="text" name="email" id="email" class="inputuser" required>
+            <label for="email" class="labelinput">&nbsp;&nbsp;Email</label>
+        </div>
+        <br> <br>
+        <div class="inputbox">
+            <input type="tel" name="telefone" id="telefone" class="inputuser" required>
+            <label for="telefone" class="labelinput">&nbsp;&nbsp;Telefone</label>
+        </div>
+        <br>
+        <div class="inputbox">
+            <p><b>&nbsp;&nbsp;Sexo</b></p>
+            <input type="radio" name="genero" id="feminino" value="feminino" required>
+            <label for="feminino">&nbsp;&nbsp;Feminino</label>
+            <br>
+            <input type="radio" name="genero" id="masculino" value="masculino" required>
+            <label for="masculino">&nbsp;&nbsp;Masculino</label>
+            <br> <br> <br>
+        </div>
+        <br>
+        <div class="inputbox">
+            <input type="date" name="nascimento" id="nascimento" class="inputuser">
+            <label for="nascimento" class="labelinput">&nbsp;&nbsp;Data de nascimento</label>
+        </div>
+        <br> <br>
+
+        <div class="inputbox">
+            <input type="text" name="cidade" id="cidade" class="inputuser" required>
+            <label for="cidade" class="labelinput">&nbsp;&nbsp;Cidade/Estado</label>
+        </div>
+        <br> <br>
+        <div class="inputbox">
+            &nbsp;&nbsp;Como conheceu Thalles Roberto?
+            <select name="conheceu" id="conheceu" class="inputuser" required>
+                <option value="" selected hidden disabled>Selecione</option>
+                <option value="redes-sociais">Redes sociais</option>
+                <option value="tv">TV</option>
+                <option value="radio">Rádio</option>
+                <option value="amigo">Indicação de amigo</option>
+                <option value="outro">Outro</option>
+            </select>
+        </div>
+        <br> <br>
+        <div class="inputbox">
+            <label for="volume">&nbsp;&nbsp;O quanto você gosta de Thalles Roberto?</label>
+            <input type="range" id="volume" name="volume" min="0" max="100">
+        </div>
+        <br></br>
+        <div class="inputbox">
+            <input type="text" name="favoritos" id="favoritos" class="inputuser" required>
+            <label for="favoritos" class="labelinput">&nbsp;&nbsp;Músicas ou álbuns favoritos</label>
+        </div>
+        <br> <br>
+        <div class="inputbox">
+            &nbsp;&nbsp;Participa de outros fã-clubes?
+            <select name="outros-fanclubs" id="outros-fanclubs" class="inputuser" required>
+                <option value="" selected hidden disabled>Responda</option>
+                <option value="sim">Sim</option>
+                <option value="nao">Não</option>
+            </select>
+        </div>
+        <br> <br>
+        <div class="inputbox">
+            &nbsp;&nbsp;Rede social favorita para acompanhar Thalles Roberto:
+            <select name="rede-social" id="rede-social" class="inputuser" required>
+                <option value="" selected hidden disabled>Selecione</option>
+                <option value="instagram">Instagram</option>
+                <option value="youtube">YouTube</option>
+                <option value="tiktok">TikTok</option>
+                <option value="facebook">Facebook</option>
+                <option value="outro">Outro</option>
+            </select>
+        </div>
+        <br> <br>
+        <div class="inputbox">
+            &nbsp;&nbsp;Deseja receber novidades do fã-clube?
+            <select name="novidades" id="novidades" class="inputuser" required>
+                <option value="" selected hidden disabled>Responda</option>
+                <option value="email">Email</option>
+                <option value="whatsapp">WhatsApp</option>
+                <option value="ambos">Ambos</option>
+                <option value="nenhum">Nenhum</option>
+            </select>
+        </div>
+        <br> <br>
+        <div class="inputbox">
+            <textarea name="sugestoes" id="sugestoes" class="inputuser" required></textarea>
+            <label for="sugestoes" class="labelinput">&nbsp;&nbsp;Sugestões ou expectativas para o fã-clube</label>
+        </div>
+    </div>
+    <br> <br>
+    <center>
+        <input type="submit" name="submit" id="submit">
+        <br> <br>
+        <button type="reset" id="reset">Limpar</button>
+        <br> <br>
+    </center>
+    </fieldset>
+    </form>
+    </div>
+</body>
+
+</html>

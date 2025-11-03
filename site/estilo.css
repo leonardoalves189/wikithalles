@@ -1,0 +1,699 @@
+/* -----------------------------
+   CONFIGURAÇÃO GLOBAL
+------------------------------*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #ffedb4;
+}
+
+/* -----------------------------
+   CORES
+------------------------------*/
+
+.cor-header { background-color: #002147; }
+.cor-nav  { background-color: #d2b48c; }
+.cor-footer { background-color: #002147; }
+
+/* -----------------------------
+   Edição link
+------------------------------*/
+a {
+    text-decoration: none;
+    color: #002147;
+    transition: all 0.4s ease;
+}
+
+a:hover {
+    color: gold;
+    transition: all 0.4s ease;
+}
+/* -----------------------------
+   Fundos 
+------------------------------*/
+.caixa {
+    background-color: LemonChiffon;
+    border-radius: 15px;
+    padding: 16px;
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 12px 30px 5px rgba(0, 33, 71, 0.8);
+}
+
+.fundo-frase1 {
+    background-color:  #297796;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    margin-left: 20px;
+    min-height: 300px;
+    box-shadow: 0 12px 30px 5px rgba(7, 110, 170, 0.6);
+}
+
+.fundo-frase2 {
+    background-color:  #d8be2d;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    margin-left: 20px;
+    min-height: 300px;
+    box-shadow: 0 12px 30px 5px rgba(214, 228, 15, 0.6);
+}
+
+
+.logosredes {
+    width: 150px;
+    height: auto;
+}
+
+.fundo-raizes {
+    background-color: #9e3032;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(158, 48, 50, 0.6);
+}
+
+.fundo-raizesvol2 {
+    background-color: #B8860B;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(184, 134, 11, 0.6);
+}
+
+.fundo-idelive {
+    background-color: #2d2d86;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(45, 45, 134, 0.6);
+}
+
+.fundo-idebonuslive {
+    background-color:  #732673;
+    border-radius: 15px;
+    padding: 32px;                           
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(115, 38, 115, 0.6);
+}
+
+.fundo-aovivosp {
+    background-color:  #8b2daa;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(139, 45, 170, 0.6);
+}
+
+.fundo-histo {
+    background-color:  rgb(61, 126, 179);
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(61, 126, 179, 0.6);
+}
+
+.fundo-histo2 {
+    background-color:  #442b7e;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(68, 43, 126, 0.6);
+}
+
+.fundo-ascancoes {
+    background-color:  #ad087c;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(	173, 8, 124, 0.6);
+}
+
+.fundo-nasaladopai {
+    background-color:  #727172;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(114, 113, 114, 0.6);
+}
+
+.fundo-nasaladopai2 {
+    background-color:  #383838;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;                               
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(83, 82, 82, 0.6);
+}
+
+.fundo-espiritosanto {
+    background-color:  #010b63;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(19, 4, 100, 0.6);
+}
+
+.fundo-idedeluxe {
+    background-color:  #1f2452;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(19, 5, 97, 0.6);
+}
+
+.fundo-oracao {
+    background-color:  #297796;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(7, 110, 170, 0.6);
+}
+
+.fundo-essencia {
+    background-color:  #4a5153;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(68, 68, 68, 0.6);
+}
+
+.fundo-essencia2 {
+    background-color:  #3d4244;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(78, 78, 78, 0.6);
+}
+
+.fundo-saudade {
+    background-color:  #794530;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(173, 99, 49, 0.6);
+}
+
+.fundo-saudade2 {
+    background-color:  #2e004d;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(102, 3, 214, 0.6);
+}
+
+.fundo-luz {
+    background-color:  #1d44c5;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(45, 22, 177, 0.6);
+}
+
+.fundo-luz2 {
+    background-color:  #ff6600;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(226, 110, 33, 0.6);
+}
+
+.fundo-acustico {
+    background-color:  #7e7e7e;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(97, 97, 97, 0.6);
+}
+
+.fundo-pentecostes {
+    background-color:  #9900ff;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(191, 31, 255, 0.6);
+}
+
+.fundo-pentecostes2 {
+    background-color:  #8701e0;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(138, 52, 196, 0.6);
+}
+
+.fundo-adorando {
+    background-color:  #888888;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(129, 129, 129, 0.6);
+}
+
+.fundo-vir {
+    background-color:  #973737;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(233, 79, 58, 0.6);
+}
+
+.fundo-vir2 {
+    background-color:  #070707;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(10, 10, 10, 0.6);
+}
+
+.fundo-avenida {
+    background-color:  #5f200d;
+    border-radius: 15px;
+    padding: 32px;
+    margin-right: 20px;
+    min-height: 150px;
+    box-shadow: 0 12px 30px 5px rgba(248, 54, 28, 0.6);
+}
+
+
+
+.fundo-raizes,
+.fundo-raizesvol2,
+.fundo-idelive,
+.fundo-idebonuslive,
+.fundo-aovivosp,
+.fundo-histo,
+.fundo-histo2,
+.fundo-ascancoes,
+.fundo-nasaladopai,
+.fundo-nasaladopai2,
+.fundo-espiritosanto,
+.fundo-idedeluxe,
+.fundo-oracao,
+.fundo-essencia,
+.fundo-essencia2,
+.fundo-saudade,
+.fundo-saudade2,
+.fundo-luz,
+.fundo-luz2,
+.fundo-acustico,
+.fundo-pentecostes,
+.fundo-pentecostes2,
+.fundo-adorando,
+.fundo-vir,
+.fundo-vir2,
+.fundo-avenida {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    height: 500px;
+}
+
+
+
+
+
+
+/* -----------------------------
+   HEADER
+------------------------------*/
+header {
+    position: relative;
+    height: 90px;
+    overflow: hidden;
+}
+
+header img {
+    position: absolute;
+    left: 10px;
+    top: 85%;
+    transform: translateY(-50%);
+    width: 15%;
+    padding: 15px;
+}
+
+header h1 {
+    position: absolute;
+    top: 9%;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 700;
+    color: gold;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+header .botao-1,
+header .botao-2 {
+    position: absolute;
+    top: 60%;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #d2b48c;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+header .botao-1 { left: 75%;}
+header .botao-2 { left: 85%; }
+
+header .botao-1:hover,
+header .botao-2:hover {
+    color: gold;
+    text-shadow: 0 0 5px gold, 0 0 10px rgba(255,215,0,0.5);
+    border-radius: 7px;
+    padding: 3px;
+    transform: scale(1.02);
+    background-color: rgba(210, 180, 140, 0.4); 
+    transition: all 0.4s ease;
+}
+
+/* -----------------------------
+   NAV
+------------------------------*/
+nav {
+    background-color: #d2b48c;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+nav a {
+    color: #002147;
+    text-decoration: none;
+    margin: 10px 0;
+    font-weight: 600;
+    font-size: 1.3rem;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0); 
+    transition: all 0.4s ease;
+}
+
+nav a:hover {
+    color: gold;
+    text-shadow: 0 0 5px gold, 0 0 10px rgba(255,215,0,0.5);
+    background-color: rgba(0, 33, 71, 0.3); 
+    border-radius: 10px;
+    padding: 10px;
+    transform: scale(1.05); 
+}
+
+
+/* -----------------------------
+   TEXTOS E TÍTULOS
+------------------------------*/
+h1, h2, h3, h4, h5, h6, p, a, span, div {
+    font-family: 'Poppins', sans-serif;
+}
+
+h1 {
+    font-size: 3.2rem;
+    color: #002147;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #002147;
+}
+
+h3 {
+    color: #002147;
+}
+
+
+h4 {
+    color: #d2b48c;
+}
+/* -----------------------------
+   CLASSES GERAIS
+------------------------------*/
+.centro { text-align: center; padding: 15px; }
+.fundo { background-color: #ffedb4; }
+
+.margin-left2{
+    margin-left: 20px;
+}
+
+.h2white {
+    font-size: 2rem;
+    color: white;
+}
+
+.bebas {
+    font-family: 'Bebas Neue';
+    padding: 20px;
+    letter-spacing: 10px;
+    transition: text-shadow 0.3s, color 0.3s;
+    cursor: default;
+}
+
+.bebas:hover {
+    color: gold;
+    text-shadow: 
+    0 0 5px #ffd900d8,
+    0 0 10px #ffd900dc,
+    0 0 80px #ffd900c7;
+}
+
+.gold {
+    width: fit-content;
+    margin: 10px auto 0 auto;
+    font-size: 3.2rem;
+}
+
+.gold h1 {
+    background-color: white;
+    border: 2px solid #002147;
+    border-radius: 10px;
+    padding: 5px 15px;
+    display: inline-block;
+    box-shadow: 0px 8px 15px rgba(0,0,0,0.9);
+}
+
+.borda {
+    border-radius: 10px;
+    box-shadow: 0px 8px 15px rgba(0,0,0,0.9);
+    margin-left: 20px;
+    margin-right: 10px;
+    border: 5px solid #002147;
+}
+
+.container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 15px;
+}
+
+.container iframe { height: 500px; }
+
+.fundo-inicial {
+    background-color: LemonChiffon;
+    border-radius: 15px;
+    padding: 10px;
+    margin-right: 20px;
+    margin-left: 10px;
+    box-shadow: 0 12px 30px 5px rgba(0, 33, 71, 0.6);
+}
+
+.foto1 {
+    float: right; 
+    margin-right: 15px; 
+    display: block;
+    width: 380px;
+    border-radius: 10px;
+    border: 5px solid #002147;
+    box-shadow: 0px 8px 15px rgba(0,0,0,0.9);
+}
+
+.foto2 {
+    float: left; 
+    margin-right: 15px; 
+    margin-top: 30px;
+    margin-bottom: 20px;
+    display: block;
+    width: 300px;
+    border-radius: 10px;
+    border: 5px solid #002147;
+    box-shadow: 0px 8px 15px rgba(0,0,0,0.9);
+}
+
+.foto3 {
+    float: left; 
+    margin-right: 15px; 
+    display: block;
+    width: 300px;
+    border-radius: 10px;
+    border: 5px solid #002147;
+    box-shadow: 0px 8px 15px rgba(0,0,0,0.9);
+}
+
+.foto4 {
+    float: right; 
+    margin-right: 15px; 
+    display: block;
+    width: 400px;
+    border-radius: 10px;
+    border: 5px solid #002147;
+    box-shadow: 0px 8px 15px rgba(0,0,0,0.9);
+}
+
+.foto5 {
+    float: left; 
+    margin-right: 15px;
+    margin-bottom: 20px;
+    display: block;
+    width: 300px;
+    border-radius: 10px;
+    border: 5px solid #002147;
+    box-shadow: 0px 8px 15px rgba(0,0,0,0.9);
+}
+
+.fotofala {
+    float: left; 
+    margin-left: 30px;
+    margin-right: 30px;
+    display: block;
+    width: 300px;
+    border-radius: 10px;
+    border: 5px solid #002147;
+    box-shadow: 0px 8px 15px rgba(0,0,0,0.9);
+}
+
+.fotofala2 {
+    float: right; 
+    margin-left: 30px;
+    margin-right: 30px;
+    display: block;
+    width: 170px;
+    border-radius: 10px;
+    border: 5px solid #002147;
+    box-shadow: 0px 8px 15px rgba(0,0,0,0.9);
+}
+
+.tamanho {
+    font-size: 1.4rem;
+}
+
+/* -----------------------------
+   FORMULÁRIOS
+------------------------------*/
+.box {
+    color: rgb(10, 10, 10);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0,0,0,0.6);
+    padding: 15px;
+    border-radius: 15px;
+    width: 20%;
+}
+
+
+.inputbox { position: relative; }
+.inputuser {
+    background: none;
+    border: none;
+    border-bottom: 1px solid #a0a19c;
+    outline: none;
+    color: #002147;
+    font-size: 15px;
+    width: 30%;
+    letter-spacing: 2px;
+}
+
+.labelinput {
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    transition: .5s;
+}
+
+.inputuser:focus ~ .labelinput,
+.inputuser:valid ~ .labelinput {
+    top: -20px;
+    font-size: 12px;
+    color: #002147;
+}
+
+#submit, #reset {
+    width: 75%;
+    border: none;
+    padding: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: #002147;
+    transition: all 0.3s ease;
+    color: #d2b48c;
+}
+
+#submit:hover {
+    background-color: #002147;
+    color: gold;
+    text-shadow: 0 0 5px gold, 0 0 10px rgba(255,215,0,0.5);
+    box-shadow: 0 0 5px gold, 0 0 10px rgba(255,215,0,0.5);
+}
+
+#reset:hover {
+    background-color: #002147;
+    color: gold;
+    text-shadow: 0 0 5px gold, 0 0 10px rgba(255,215,0,0.5);
+    box-shadow: 0 0 5px gold, 0 0 10px rgba(255,215,0,0.5);
+}
+
+#submit:active, #reset:active {
+    background-color: gold; 
+    color: #002147;          
+    transform: scale(0.98);  
+}
+
+.formatacao-forms {
+    background-color: LemonChiffon;
+    border-radius: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 20px;
+    box-shadow: 0 12px 30px 5px rgba(0, 33, 71, 0.8);
+}
